@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f7;
+}
+
+/* Navbar */
+.navbar {
+    background: #142d5e;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: #38bdf8;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Dashboard */
+.container {
+    padding: 30px;
+}
+
+.heading {
+    color: #142d5e;
+    margin-bottom: 25px;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #0001;
+}
+
+.card h3 {
+    color: #64748b;
+}
+
+.card h1 {
+    color: #2563eb;
+    margin-top: 15px;
+}
+
+/* Form */
+.box {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+.box h2 {
+    color: #142d5e;
+    margin-bottom: 20px;
+}
+
+.form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+input, select {
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    width: 100%;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #142d5e;
+}
+
+/* Student Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #dbeafe;
+    color: #142d5e;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+.status {
+    color: green;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #142d5e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media(max-width: 750px) {
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .form {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .table-box {
+        overflow-x: auto;
+    }
+}
+
+@media(max-width: 450px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+<div class="navbar">
+    <h2>🎓 StudentHub</h2>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#add">Add Student</a>
+        <a href="#records">Records</a>
+    </div>
+</div>
+<div class="container" id="home">
+
+    <h1 class="heading">Student Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Students</h3>
+            <h1>250</h1>
+        </div>
+
+        <div class="card">
+            <h3>Present Students</h3>
+            <h1>220</h1>
+        </div>
+
+        <div class="card">
+            <h3>Absent Students</h3>
+            <h1>30</h1>
+        </div>
+
+        <div class="card">
+            <h3>Total Courses</h3>
+            <h1>12</h1>
+        </div>
+
+    </div>
+    <div class="box" id="add">
+
+        <h2>➕ Add New Student</h2>
+
+        <form class="form">
+
+            <input type="text" placeholder="Student Name">
+
+            <input type="text" placeholder="Roll Number">
+
+            <input type="email" placeholder="Email Address">
+
+            <input type="tel" placeholder="Phone Number">
+
+            <select>
+                <option>Select Department</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+            </select>
+
+            <select>
+                <option>Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <button type="button">Add Student</button>
+
+        </form>
+    </div>
+    <div class="box" id="records">
+
+        <h2>📚 Student Records</h2>
+
+        <div class="table-box">
+        <table>
+
+            <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Year</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Ranjan Kumar</td>
+                <td>CSE</td>
+                <td>1st Year</td>
+                <td class="status">Active</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Rahul Sharma</td>
+                <td>ECE</td>
+                <td>1st Year</td>
+                <td class="status">Active</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Aman Kumar</td>
+                <td>Mechanical</td>
+                <td>2nd Year</td>
+                <td class="status">Active</td>
+            </tr>
+
+            <tr>
+                <td>104</td>
+                <td>Priya Singh</td>
+                <td>CSE</td>
+                <td>3rd Year</td>
+                <td class="status">Active</td>
+            </tr>
+
+        </table>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2027 Student Management System | Designed by Ranjan Kumar</p>
+</footer>
+</html>
+</body>
