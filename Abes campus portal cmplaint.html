@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABES Campus Complaint Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+
+    <div class="brand">
+        <div class="logo">A</div>
+
+        <div>
+            <h2>ABES <span>Care</span></h2>
+            <small>CAMPUS COMPLAINT PORTAL</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#complaint">Submit Complaint</a>
+        <a href="#tracking">Track Complaint</a>
+        <a href="#help">Help</a>
+    </nav>
+
+    <a href="#complaint" class="nav-btn">Report Issue +</a>
+
+</header>
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">STUDENT SUPPORT PLATFORM</span>
+
+        <h1>
+            Your Voice Matters.<br>
+            <span>We Care About Your Campus.</span>
+        </h1>
+
+        <p>
+            A digital platform for students to report campus
+            problems and share their concerns easily.
+            Help us make our campus better.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#complaint" class="primary-btn">
+                Submit Complaint
+            </a>
+
+            <a href="#tracking" class="secondary-btn">
+                Track Complaint
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h3>24/7</h3>
+                <p>Portal Access</p>
+            </div>
+
+            <div>
+                <h3>Easy</h3>
+                <p>Complaint Form</p>
+            </div>
+
+            <div>
+                <h3>Digital</h3>
+                <p>Support System</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-card">
+
+        <div class="card-top">
+            <h3>Campus Support</h3>
+            <span>● Online Demo</span>
+        </div>
+
+        <div class="support-item">
+            <div class="support-icon blue">📶</div>
+
+            <div>
+                <h4>Wi-Fi Issues</h4>
+                <p>Internet connectivity</p>
+            </div>
+
+            <span class="status pending">Pending</span>
+        </div>
+
+        <div class="support-item">
+            <div class="support-icon orange">💡</div>
+
+            <div>
+                <h4>Electricity</h4>
+                <p>Classroom maintenance</p>
+            </div>
+
+            <span class="status progress">In Progress</span>
+        </div>
+
+        <div class="support-item">
+            <div class="support-icon green">🧹</div>
+
+            <div>
+                <h4>Cleanliness</h4>
+                <p>Campus facilities</p>
+            </div>
+
+            <span class="status resolved">Resolved</span>
+        </div>
+
+        <div class="support-note">
+            Your feedback helps improve campus life.
+        </div>
+
+    </div>
+
+</section>
+<section class="features">
+
+    <div class="section-heading">
+        <span>OUR SERVICES</span>
+        <h2>What Can You Report?</h2>
+        <p>Select a category related to your campus problem.</p>
+    </div>
+
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">📶</div>
+            <h3>Wi-Fi Problems</h3>
+            <p>Report internet and network connectivity issues.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🏫</div>
+            <h3>Classroom Issues</h3>
+            <p>Report classroom equipment and infrastructure problems.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💻</div>
+            <h3>Lab Issues</h3>
+            <p>Report computer and laboratory equipment problems.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🧹</div>
+            <h3>Cleanliness</h3>
+            <p>Report sanitation and campus cleanliness concerns.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💡</div>
+            <h3>Electricity</h3>
+            <p>Report lighting and electricity-related problems.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🚌</div>
+            <h3>Transport</h3>
+            <p>Report college transport-related concerns.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="complaint-section" id="complaint">
+
+    <div class="section-heading">
+        <span>REPORT YOUR ISSUE</span>
+        <h2>Submit a Complaint</h2>
+        <p>Fill in the details below to report your campus problem.</p>
+    </div>
+
+
+    <div class="form-container">
+
+        <form action="#" method="post">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label>Student Name</label>
+
+                    <input type="text"
+                    placeholder="Enter your full name" required>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Roll Number</label>
+
+                    <input type="text"
+                    placeholder="Enter your roll number" required>
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label>Department</label>
+
+                    <select required>
+                        <option value="">Select Department</option>
+                        <option>CSE</option>
+                        <option>AIML</option>
+                        <option>ECE</option>
+                        <option>Mechanical</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Complaint Category</label>
+
+                    <select required>
+                        <option value="">Select Category</option>
+                        <option>Wi-Fi Problem</option>
+                        <option>Classroom Issue</option>
+                        <option>Laboratory Issue</option>
+                        <option>Cleanliness</option>
+                        <option>Electricity</option>
+                        <option>Transport</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label>Location</label>
+
+                    <input type="text"
+                    placeholder="Enter building / room location" required>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Priority</label>
+
+                    <select required>
+                        <option value="">Select Priority</option>
+                        <option>Low</option>
+                        <option>Medium</option>
+                        <option>High</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+                <label>Complaint Subject</label>
+
+                <input type="text"
+                placeholder="Enter complaint subject" required>
+            </div>
+
+
+            <div class="form-group">
+                <label>Complaint Description</label>
+
+                <textarea rows="5"
+                placeholder="Describe your problem in detail..."
+                required></textarea>
+            </div>
+
+
+            <div class="form-group">
+                <label>Contact Email</label>
+
+                <input type="email"
+                placeholder="Enter your email address" required>
+            </div>
+
+
+            <button type="submit" class="submit-btn">
+                Submit Complaint →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<section class="tracking-section" id="tracking">
+
+    <div class="section-heading">
+        <span>COMPLAINT MANAGEMENT</span>
+        <h2>Recent Complaint Records</h2>
+        <p>Sample dashboard showing complaint status.</p>
+    </div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Complaint ID</th>
+                    <th>Category</th>
+                    <th>Location</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+                    <td>#AB001</td>
+                    <td>Wi-Fi Issue</td>
+                    <td>Academic Block</td>
+                    <td>01 Jan 2027</td>
+                    <td>
+                        <span class="status pending">Pending</span>
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td>#AB002</td>
+                    <td>Electricity</td>
+                    <td>Classroom</td>
+                    <td>30 Dec 2026</td>
+                    <td>
+                        <span class="status progress">In Progress</span>
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td>#AB003</td>
+                    <td>Cleanliness</td>
+                    <td>Library</td>
+                    <td>29 Dec 2026</td>
+                    <td>
+                        <span class="status resolved">Resolved</span>
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td>#AB004</td>
+                    <td>Lab Issue</td>
+                    <td>Computer Lab</td>
+                    <td>28 Dec 2026</td>
+                    <td>
+                        <span class="status pending">Pending</span>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+<section class="admin-section">
+
+    <div class="admin-content">
+
+        <div>
+            <span>ADMINISTRATION</span>
+            <h2>Campus Support Dashboard</h2>
+
+            <p>
+                A dedicated administrative interface can help
+                authorized staff review complaints, assign
+                departments and update resolution status.
+            </p>
+
+            <a href="#help" class="admin-btn">
+                Admin Information →
+            </a>
+        </div>
+
+
+        <div class="admin-box">
+
+            <div>
+                <span>📥</span>
+                <h3>New Complaints</h3>
+                <p>Review submissions</p>
+            </div>
+
+            <div>
+                <span>⚙️</span>
+                <h3>Manage Issues</h3>
+                <p>Review assigned issues</p>
+            </div>
+
+            <div>
+                <span>✅</span>
+                <h3>Resolution</h3>
+                <p>Update complaint status</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="help-section" id="help">
+
+    <div class="section-heading">
+        <span>STUDENT SUPPORT</span>
+        <h2>Need Assistance?</h2>
+        <p>For official grievance assistance, contact the appropriate college office.</p>
+    </div>
+
+    <div class="help-card">
+        <div class="help-icon">🎓</div>
+
+        <h3>ABES Engineering College</h3>
+
+        <p>Campus Complaint Portal – Academic Project Demo</p>
+
+        <a href="https://www.abes.ac.in/" target="_blank">
+            Visit Official College Website →
+        </a>
+    </div>
+
+</section>
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h2>ABES <span>Care</span></h2>
+
+            <p>
+                A smarter way to report campus problems
+                and improve the student experience.
+            </p>
+        </div>
+
+
+        <div>
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#complaint">Submit Complaint</a>
+            <a href="#tracking">Track Complaint</a>
+        </div>
+
+
+        <div>
+            <h3>Project Details</h3>
+
+            <p>Project: Campus Complaint Portal</p>
+            <p>Technology: HTML & CSS</p>
+            <p>ABES Engineering College</p>
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+        © 2027 ABES Campus Complaint Portal.
+        Academic Project Demonstration.
+    </div>
+
+</footer>
+</body>
+</html>
